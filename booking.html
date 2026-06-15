@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations | AURA Luxury Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .booking-container {
+            max-width: 800px;
+            margin: -100px auto 100px;
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            padding: 50px;
+            border-radius: 8px;
+            position: relative;
+            z-index: 10;
+        }
+        .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 30px; }
+        .full-width { grid-column: 1 / -1; }
+        textarea { background: transparent; border: none; border-bottom: 1px solid rgba(255,255,255,0.3); color: white; padding: 10px 0; width: 100%; font-family: inherit; resize: none; outline: none; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">AU<span>RA</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="booking.html" class="text-gold">Book Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" style="height: 60vh;">
+        <img src="https://images.unsplash.com/photo-1542314831-c6a4d2748610?auto=format&fit=crop&w=1920&q=80" alt="Booking" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 style="font-size: 3rem;">Secure Your Stay</h1>
+        </div>
+    </section>
+
+    <!-- Glassmorphism Booking Form -->
+    <div class="booking-container">
+        <form action="success.html">
+            <div class="form-grid">
+                <div class="input-group">
+                    <label>First Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="input-group">
+                    <label>Last Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="input-group">
+                    <label>Check In</label>
+                    <input type="date" required>
+                </div>
+                <div class="input-group">
+                    <label>Check Out</label>
+                    <input type="date" required>
+                </div>
+                <div class="input-group">
+                    <label>Select Room</label>
+                    <select required>
+                        <option value="presidential">Presidential Suite - $1,200</option>
+                        <option value="ocean">Ocean Villa - $850</option>
+                        <option value="penthouse">Royal Penthouse - $2,500</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Guests</label>
+                    <select required>
+                        <option value="1">1 Adult</option>
+                        <option value="2">2 Adults</option>
+                        <option value="3">2 Adults, 1 Child</option>
+                    </select>
+                </div>
+                <div class="input-group full-width">
+                    <label>Special Requests</label>
+                    <textarea rows="3" placeholder="Airport transfer, dietary requirements, etc."></textarea>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-solid full-width" style="width: 100%;">Confirm Reservation</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spa & Wellness | AURA Luxury Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">AU<span>RA</span></a>
+            
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="rooms.html">Rooms & Suites &#9662;</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="rooms.html">All Rooms</a></li>
+                        <li><a href="room-details.html">Presidential Suite</a></li>
+                        <li><a href="room-details.html">Ocean View Villa</a></li>
+                    </ul>
+                </li>
+                <li><a href="restaurant.html">Dining</a></li>
+                <li><a href="spa.html" class="text-gold">Spa & Wellness</a></li>
+                <li><a href="events.html">Weddings & Events</a></li>
+                <li><a href="booking.html" class="btn btn-solid">Book Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section for Spa -->
+    <section class="hero" style="min-height: 50vh; padding-top: 150px;">
+        <img src="https://images.pexels.com/photos/3757942/pexels-photo-3757942.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Luxury Spa" class="hero-bg">
+        <div class="hero-overlay" style="background: rgba(10, 10, 10, 0.6);"></div>
+        
+        <div class="hero-content">
+            <h1 style="font-size: 4rem;">Rejuvenate Your Soul</h1>
+            <p>Experience world-class holistic treatments and therapies.</p>
+        </div>
+    </section>
+
+    <!-- Spa Services Section -->
+    <section class="section-padding">
+        <div class="text-center">
+            <span class="section-subtitle">Find Your Inner Peace</span>
+            <h2 class="section-title">Signature Treatments</h2>
+        </div>
+
+        <div class="rooms-grid">
+            <!-- Treatment 1 -->
+            <div class="room-card text-center">
+                <div class="room-img-wrapper" style="height: 250px;">
+                    <img src="https://images.pexels.com/photos/3997989/pexels-photo-3997989.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Massage Therapy" class="room-img">
+                </div>
+                <div class="room-details">
+                    <span class="room-price">$150 / 60 Min</span>
+                    <h3 class="text-gold" style="font-size: 1.8rem; margin-bottom: 10px;">Deep Tissue Massage</h3>
+                    <p style="margin-bottom: 20px;">Relieve muscle tension and restore balance with our expert therapists.</p>
+                    <a href="booking.html" class="btn">Book Appointment</a>
+                </div>
+            </div>
+
+            <!-- Treatment 2 -->
+            <div class="room-card text-center">
+                <div class="room-img-wrapper" style="height: 250px;">
+                    <img src="https://images.pexels.com/photos/3757955/pexels-photo-3757955.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Facial Treatment" class="room-img">
+                </div>
+                <div class="room-details">
+                    <span class="room-price">$120 / 45 Min</span>
+                    <h3 class="text-gold" style="font-size: 1.8rem; margin-bottom: 10px;">Aromatherapy Facial</h3>
+                    <p style="margin-bottom: 20px;">Purify and hydrate your skin with organic essential oils and botanical extracts.</p>
+                    <a href="booking.html" class="btn">Book Appointment</a>
+                </div>
+            </div>
+
+            <!-- Treatment 3 -->
+            <div class="room-card text-center">
+                <div class="room-img-wrapper" style="height: 250px;">
+                    <img src="https://images.pexels.com/photos/6629542/pexels-photo-6629542.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Thermal Baths" class="room-img">
+                </div>
+                <div class="room-details">
+                    <span class="room-price">$350 / Half Day</span>
+                    <h3 class="text-gold" style="font-size: 1.8rem; margin-bottom: 10px;">Couples Retreat</h3>
+                    <p style="margin-bottom: 20px;">A private thermal bath experience followed by a synchronized couples massage.</p>
+                    <a href="booking.html" class="btn">Book Appointment</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo">AU<span>RA</span></a>
+                <p style="margin-top: 20px;">Setting the global standard for luxury hospitality, elegant design, and unparalleled service.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="rooms.html">Rooms & Suites</a></li>
+                    <li><a href="spa.html">Spa & Wellness</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Legal & Info</h3>
+                <ul>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="terms.html">Terms & Conditions</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p style="margin-bottom: 15px;">Subscribe for exclusive offers and news.</p>
+                <div class="input-group" style="margin-bottom: 15px;">
+                    <input type="email" placeholder="Your Email Address" required>
+                </div>
+                <button class="btn btn-solid" style="width: 100%;">Subscribe</button>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURA Luxury Hotel. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

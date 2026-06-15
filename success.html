@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Successful | AURA Luxury Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .success-container {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .success-card {
+            background: rgba(26, 26, 26, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.5); /* Gold border */
+            padding: 60px 50px;
+            text-align: center;
+            border-radius: 12px;
+            max-width: 600px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+            z-index: 10;
+            animation: fadeInUp 1s ease forwards;
+        }
+        .checkmark-circle {
+            width: 80px;
+            height: 80px;
+            border: 3px solid var(--clr-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2.5rem;
+            color: var(--clr-gold);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+        }
+        .booking-ref {
+            margin: 30px 0 40px;
+            padding: 15px;
+            border: 1px dashed var(--clr-gold);
+            background: rgba(0, 0, 0, 0.3);
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="success-container">
+        <img src="https://images.pexels.com/photos/338504/pexels-photo-338504.jpeg?auto=compress&cs=tinysrgb&w=1920" class="hero-bg" alt="Luxury Background">
+        <div class="hero-overlay" style="background: rgba(10,10,10,0.75);"></div>
+
+        <div class="success-card">
+            <div class="checkmark-circle">✓</div>
+            
+            <h1 style="margin-bottom: 15px; font-size: 2.5rem;">Reservation Confirmed</h1>
+            
+            <p style="font-size: 1.1rem; color: #ccc; line-height: 1.8;">
+                Thank you for choosing AURA Luxury Hotel. Your booking was successful, and a confirmation email has been sent to your address.
+            </p>
+            
+            <div class="booking-ref">
+                <p style="color: var(--clr-white); font-size: 0.9rem; text-transform: uppercase;">Your Booking Reference:</p>
+                <p style="color: var(--clr-gold); font-weight: bold; font-size: 1.2rem; margin-top: 5px;">#AURA-9824X</p>
+            </div>
+            
+            <a href="index.html" class="btn btn-solid" style="padding: 15px 40px;">Return to Home</a>
+        </div>
+    </div>
+
+</body>
+</html>

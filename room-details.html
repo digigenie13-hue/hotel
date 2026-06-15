@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Details | AURA Luxury Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* CSS Panorama / 3D Scroll Viewer */
+        .panorama-container {
+            width: 100%;
+            height: 60vh;
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scrollbar-width: none; /* Hide scrollbar Firefox */
+            gap: 5px;
+            border: 2px solid var(--clr-gold);
+        }
+        .panorama-container::-webkit-scrollbar { display: none; /* Hide scrollbar Chrome */ }
+        
+        .panorama-slide {
+            min-width: 100%;
+            height: 100%;
+            object-fit: cover;
+            scroll-snap-align: center;
+        }
+
+        .room-specs {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            background: var(--clr-charcoal);
+            padding: 30px;
+            margin-top: -30px;
+            position: relative;
+            z-index: 10;
+            border-top: 3px solid var(--clr-gold);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">AU<span>RA</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html" class="text-gold">Rooms</a></li>
+                <li><a href="booking.html" class="btn btn-solid">Book Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 40vh; padding-top: 100px;">
+        <img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Presidential Suite" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 style="font-size: 3.5rem;">The Presidential Suite</h1>
+            <p>Experience absolute perfection.</p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <!-- 3D / Panoramic View Section -->
+        <h2 class="text-gold" style="margin-bottom: 20px;">Virtual Room Tour (Swipe / Scroll to view)</h2>
+        <div class="panorama-container">
+            <!-- Angles of the room -->
+            <img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=1920" class="panorama-slide" alt="Angle 1">
+            <img src="https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=1920" class="panorama-slide" alt="Angle 2">
+            <img src="https://images.pexels.com/photos/262048/pexels-photo-262048.jpeg?auto=compress&cs=tinysrgb&w=1920" class="panorama-slide" alt="Angle 3">
+        </div>
+
+        <div class="room-specs">
+            <div><strong class="text-gold">Size:</strong> <br>1,200 sq ft</div>
+            <div><strong class="text-gold">Capacity:</strong> <br>Up to 3 Guests</div>
+            <div><strong class="text-gold">Bed:</strong> <br>1 King Size</div>
+            <div><strong class="text-gold">View:</strong> <br>Panoramic Ocean</div>
+        </div>
+
+        <div style="margin-top: 50px;">
+            <h2 style="margin-bottom: 20px;">Room Amenities</h2>
+            <ul style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; color: #ccc;">
+                <li>✓ 24-Hour Butler Service</li>
+                <li>✓ Private Infinity Plunge Pool</li>
+                <li>✓ Italian Marble Bathroom</li>
+                <li>✓ In-room Smart Controls</li>
+                <li>✓ Complimentary Premium Mini Bar</li>
+                <li>✓ Daily Fresh Fruit & Champagne</li>
+            </ul>
+        </div>
+
+        <div style="margin-top: 50px; text-align: center;">
+            <p style="font-size: 2rem; color: var(--clr-gold); font-family: var(--font-heading); margin-bottom: 20px;">$1,200 / Night</p>
+            <a href="booking.html" class="btn btn-solid" style="padding: 20px 50px; font-size: 1.2rem;">Reserve This Suite</a>
+        </div>
+    </section>
+
+</body>
+</html>

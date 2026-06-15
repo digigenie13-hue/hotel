@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fine Dining | AURA Luxury Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .menu-item { border-bottom: 1px dashed rgba(212, 175, 55, 0.3); padding: 20px 0; display: flex; justify-content: space-between; align-items: center; }
+        .menu-item h4 { font-size: 1.2rem; color: var(--clr-gold); margin-bottom: 5px; }
+        .menu-item p { font-size: 0.9rem; color: #aaa; max-width: 80%; }
+        .price { font-family: var(--font-heading); font-size: 1.2rem; color: white; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">AU<span>RA</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="restaurant.html" class="text-gold">Dining</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" style="height: 50vh;">
+        <img src="https://images.unsplash.com/photo-1414235077428-33898dd1458c?auto=format&fit=crop&w=1920&q=80" alt="Restaurant" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 style="font-size: 3rem;">Culinary Excellence</h1>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="text-center">
+            <span class="section-subtitle">Michelin Star Experience</span>
+            <h2 class="section-title">Dinner Menu</h2>
+        </div>
+        
+        <div class="rooms-grid" style="max-width: 1000px; margin: 0 auto;">
+            <div>
+                <h3 style="margin-bottom: 20px; text-transform: uppercase;">Starters</h3>
+                <div class="menu-item">
+                    <div><h4>Wagyu Beef Tartare</h4><p>Quail egg, black truffle, artisan sourdough</p></div>
+                    <div class="price">$45</div>
+                </div>
+                <div class="menu-item">
+                    <div><h4>Pan-Seared Scallops</h4><p>Cauliflower purée, golden caviar, citrus beurre blanc</p></div>
+                    <div class="price">$38</div>
+                </div>
+            </div>
+            <div>
+                <h3 style="margin-bottom: 20px; text-transform: uppercase;">Mains</h3>
+                <div class="menu-item">
+                    <div><h4>Chilean Sea Bass</h4><p>Saffron risotto, charred asparagus, lobster foam</p></div>
+                    <div class="price">$65</div>
+                </div>
+                <div class="menu-item">
+                    <div><h4>Herb-Crusted Lamb Rack</h4><p>Fondant potatoes, minted pea purée, red wine jus</p></div>
+                    <div class="price">$72</div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

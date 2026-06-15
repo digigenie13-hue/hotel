@@ -1,0 +1,186 @@
+/* ==========================================================================
+   Base & Reset (This fixes the blue links and dots)
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+:root {
+    --clr-black: #0a0a0a;
+    --clr-charcoal: #1a1a1a;
+    --clr-white: #ffffff;
+    --clr-gold: #d4af37;
+    --clr-gold-hover: #b5952f;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Montserrat', sans-serif;
+    --transition-fast: 0.3s ease;
+    --transition-smooth: 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--clr-black);
+    color: #e0e0e0;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    color: var(--clr-white);
+}
+
+a {
+    text-decoration: none; /* Removes underlines */
+    color: inherit;
+    transition: var(--transition-fast);
+}
+
+ul {
+    list-style: none; /* Removes bullets */
+}
+
+.text-gold { color: var(--clr-gold); }
+.text-center { text-align: center; }
+.section-padding { padding: 100px 5%; }
+
+.section-title { font-size: 3rem; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 2px; }
+.section-subtitle { font-size: 1rem; color: var(--clr-gold); text-transform: uppercase; letter-spacing: 4px; margin-bottom: 1rem; display: block; }
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: 1px solid var(--clr-gold);
+    cursor: pointer;
+    background: transparent;
+    color: var(--clr-white);
+    transition: var(--transition-smooth);
+}
+
+.btn:hover { background: var(--clr-gold); color: var(--clr-black); }
+
+.btn-solid { background: var(--clr-gold); color: var(--clr-black); border: none; }
+.btn-solid:hover { background: var(--clr-white); color: var(--clr-black); }
+
+/* ==========================================================================
+   Header & Navigation
+   ========================================================================== */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    background: linear-gradient(to bottom, rgba(10,10,10,0.9) 0%, rgba(10,10,10,0) 100%);
+    backdrop-filter: blur(5px);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.nav-container { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; }
+.logo { font-family: var(--font-heading); font-size: 2rem; color: var(--clr-white); letter-spacing: 3px; text-transform: uppercase; }
+.logo span { color: var(--clr-gold); }
+
+.nav-links { display: flex; gap: 30px; align-items: center; }
+.nav-links a { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1.5px; }
+.nav-links a:hover { color: var(--clr-gold); }
+
+#menu-toggle { display: none; }
+.menu-btn { display: none; } /* Hidden on desktop */
+
+/* ==========================================================================
+   Hero Section
+   ========================================================================== */
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 120px;
+    padding-bottom: 50px;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 10, 10, 0.5);
+    z-index: -1;
+}
+
+.hero-content { margin-bottom: 80px; }
+.hero h1 { font-size: 5rem; margin-bottom: 20px; letter-spacing: 5px; }
+.hero p { font-size: 1.2rem; letter-spacing: 2px; }
+
+/* ==========================================================================
+   Booking Preview Form (Fixed & Premium)
+   ========================================================================== */
+.booking-preview {
+    width: 85%;
+    max-width: 1200px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    padding: 40px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    align-items: end;
+}
+
+.input-group label { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--clr-gold); margin-bottom: 12px; font-weight: 600; display: block; text-align: left;}
+.input-group input, .input-group select {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+    color: var(--clr-white);
+    padding: 10px 0;
+    font-size: 1.1rem;
+    outline: none;
+}
+.input-group select option { background: var(--clr-charcoal); color: var(--clr-white); }
+
+/* ==========================================================================
+   Room Cards & Footer
+   ========================================================================== */
+.rooms-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px; margin-top: 50px; }
+.room-card { background: var(--clr-charcoal); overflow: hidden; border: 1px solid transparent; transition: var(--transition-smooth); }
+.room-card:hover { border-color: rgba(212, 175, 55, 0.4); transform: translateY(-10px); }
+.room-img-wrapper { width: 100%; height: 300px; overflow: hidden; }
+.room-img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition-smooth); }
+.room-card:hover .room-img { transform: scale(1.1); }
+.room-details { padding: 30px; }
+.room-price { color: var(--clr-gold); font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 15px; display: block; }
+
+footer { background: var(--clr-charcoal); padding: 80px 5% 30px; border-top: 1px solid rgba(255,255,255,0.05); }
+.footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; margin-bottom: 50px; }
+.footer-col h3 { color: var(--clr-gold); margin-bottom: 20px; }
+.footer-col ul li { margin-bottom: 10px; }
+.footer-bottom { text-align: center; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); }
