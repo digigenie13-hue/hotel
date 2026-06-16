@@ -184,3 +184,118 @@ footer { background: var(--clr-charcoal); padding: 80px 5% 30px; border-top: 1px
 .footer-col h3 { color: var(--clr-gold); margin-bottom: 20px; }
 .footer-col ul li { margin-bottom: 10px; }
 .footer-bottom { text-align: center; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); }
+/* ==========================================================================
+   Mobile Responsiveness (Media Queries)
+   ========================================================================== */
+
+/* Styling for the Hamburger Menu Icon */
+.menu-btn {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 6px;
+    z-index: 1001;
+}
+
+.menu-btn span {
+    width: 30px;
+    height: 2px;
+    background: var(--clr-white);
+    transition: var(--transition-fast);
+}
+
+/* Tablet Screens */
+@media (max-width: 992px) {
+    .hero h1 { 
+        font-size: 3.5rem; 
+    }
+    
+    .booking-preview { 
+        width: 95%; 
+        padding: 30px; 
+        grid-template-columns: 1fr 1fr; /* 2 columns on tablet */
+    }
+}
+
+/* Mobile Screens */
+@media (max-width: 768px) {
+    /* Show Hamburger Menu */
+    .menu-btn { 
+        display: flex; 
+    }
+    
+    /* Hide navigation links by default and style as a sidebar/dropdown */
+    .nav-links {
+        position: absolute;
+        top: 75px;
+        left: -100%; /* Hidden off-screen */
+        width: 100%;
+        background: rgba(26, 26, 26, 0.98); /* Charcoal background */
+        backdrop-filter: blur(10px);
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 0;
+        transition: var(--transition-smooth);
+        border-bottom: 2px solid var(--clr-gold);
+    }
+
+    /* Show menu when checkbox is clicked (Pure CSS magic) */
+    #menu-toggle:checked ~ .nav-links {
+        left: 0;
+    }
+
+    /* Animate Hamburger icon to an 'X' */
+    #menu-toggle:checked ~ .menu-btn span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+        background: var(--clr-gold);
+    }
+    #menu-toggle:checked ~ .menu-btn span:nth-child(2) {
+        opacity: 0;
+    }
+    #menu-toggle:checked ~ .menu-btn span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+        background: var(--clr-gold);
+    }
+
+    /* Adjust padding for mobile nav links */
+    .nav-links a {
+        padding: 15px 0;
+        font-size: 1.1rem;
+    }
+
+    /* Hero Section Fixes for Mobile */
+    .hero {
+        padding-top: 100px;
+    }
+    .hero h1 { 
+        font-size: 2.5rem; 
+        letter-spacing: 2px;
+    }
+    .hero p { 
+        font-size: 0.9rem; 
+    }
+
+    /* Make Booking Form 1 Column */
+    .booking-preview { 
+        grid-template-columns: 1fr; 
+        gap: 15px; 
+        padding: 20px;
+    }
+
+    /* Make Grids 1 Column */
+    .rooms-grid { 
+        grid-template-columns: 1fr; 
+        gap: 30px;
+    }
+
+    /* Adjust Spacing & Titles */
+    .section-padding { 
+        padding: 60px 5%; 
+    }
+    .section-title { 
+        font-size: 2rem; 
+    }
+    .room-img-wrapper {
+        height: 250px;
+    }
+}
